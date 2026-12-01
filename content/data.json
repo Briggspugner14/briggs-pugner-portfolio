@@ -66,7 +66,7 @@
       "advisors": "Yuhao Qiang",
       "duration": "2025–Present",
       "status": "In development",
-      "image": "assets/WebsiteImages/eis-instrument-diagram.png",
+      "image": "assets/WebsiteImages/cell_impedance.png",
       "description": "100 MHz FPGA quadrature demodulation and a transimpedance front end. At 10 kHz, five reference resistors agreed with a Keysight 34450A to 0.53 Ω rms.",
       "technologies": ["FPGA", "Lock-in", "Analog front end"],
       "link": "projects/cell-impedance-project.html"

@@ -1332,11 +1332,15 @@ body {
 .poster-row img {
     width: auto;
     height: auto;
-    max-width: 210px;
+    max-width: 190px;
     align-self: flex-start;
     object-fit: contain;
     border-radius: 12px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.poster-row img.poster-wide {
+    max-width: 320px;
 }
 
 .research-lede {
