@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MUSE Stellarator Project - Briggs Pugner</title>
+    <title>Mirror Langmuir probe for MUSE — Briggs Pugner</title>
     <link rel="stylesheet" href="../styles.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -120,8 +120,8 @@
                 <i class="fas fa-arrow-left"></i>
                 Back to Portfolio
             </a>
-            <h1>Mirror Langmuir Probe for MUSE Compact Stellarator</h1>
-            <p>Fusion Research & Plasma Diagnostics</p>
+            <h1>Mirror Langmuir probe for MUSE</h1>
+            <p>Science Undergraduate Laboratory Internship, Princeton Plasma Physics Laboratory</p>
         </div>
     </div>
 
@@ -131,19 +131,19 @@
             <div class="meta-grid">
                 <div class="meta-item">
                     <h4>Duration</h4>
-                    <p>Summer 2025</p>
+                    <p>Jun–Aug 2025</p>
                 </div>
                 <div class="meta-item">
                     <h4>Role</h4>
-                    <p>Research Intern</p>
+                    <p>SULI Intern</p>
                 </div>
                 <div class="meta-item">
-                    <h4>Collaboration</h4>
-                    <p>PPPL</p>
+                    <h4>Lab</h4>
+                    <p>PPPL · Mentor: Kenneth C. Hammond</p>
                 </div>
                 <div class="meta-item">
                     <h4>Status</h4>
-                    <p>Ongoing</p>
+                    <p>APS DPP 2025 abstract</p>
                 </div>
             </div>
         </div>
@@ -152,20 +152,16 @@
             <h2>Abstract</h2>
             <p>Accurate and time-resolved measurements of plasma parameters are critical for understanding the dynamics of magnetic confinement devices. In the MUSE compact stellarator, the need for precise diagnostics is addressed using a high-time-resolution system based on the Mirror Langmuir Probe (MLP). Unlike conventional Langmuir probes, which sweep across a wide range of bias voltages, the MLP rapidly cycles through pre-selected voltages to extract electron temperature (Te), electron density (ne), and floating potential (Vf) from a single probe tip. This rapid cycling enables spatially and temporally localized measurements, essential for studying transient events in the core, edge, and scrape-off layer (SOL) regions.</p>
             
-            <p>The MLP system was implemented using a field-programmable gate array (FPGA), following the approach described by Vincent et al. [1]. During this internship project, the focus was on ensuring robust control and data acquisition software, diagnosing and resolving errors, and rebuilding the code within a Linux virtual machine using the Koheron make system. The FPGA implementation was subsequently deployed to hardware, and the system was integrated into the MUSE experimental platform. These efforts establish a foundation for high-fidelity measurements of transient plasma dynamics and demonstrate the feasibility of FPGA-based, high-speed diagnostics in stellarator research.</p>
+            <p>During the SULI internship I reverse-engineered the Vivado and VHDL implementation of a mirror Langmuir probe for three discrete biases and deployed it on a Red Pitaya. The expected bias relationships were checked on the bench with a second, clock-synchronized Red Pitaya simulating the plasma current. That work is the conference abstract “High-Time-Resolution Mirror Langmuir Probe Diagnostics for Transient Plasma Measurements in the MUSE Stellarator,” presented at the 67th Annual Meeting of the APS Division of Plasma Physics (2025), with X. Chu, K. C. Hammond, J. A. Kiviat, M. C. Zarnstorff, and L. Hyppolite.</p>
         </div>
 
         <div class="project-section">
             <h2>My Contributions</h2>
             <ul>
-                <li>Migrated and stabilized control software within a Linux environment using the Koheron make system for FPGA deployment and diagnostics development.</li>
-                <li>Implemented FPGA-based rapid bias voltage cycling for the Mirror Langmuir Probe (MLP), enabling high-time-resolution measurements of plasma parameters in the MUSE stellarator.</li>
-                <li>Reverse engineered and rebuilt FPGA code, reconstructed module interconnections, and resolved issues from incomplete documentation and duplicate code modules.</li>
-                <li>Integrated the MLP system into the MUSE experimental platform, including data acquisition, synchronization, and off-board streaming capabilities.</li>
-                <li>Developed and validated real-time data acquisition and control software on the Red Pitaya FPGA board, using Python for hardware communication.</li>
-                <li>Designed and tested high-speed data acquisition for extracting electron temperature, electron density, and floating potential, achieving microsecond-scale timing resolution.</li>
-                <li>Created a test bench, including a secondary Red Pitaya unit for simulated plasma current response, ensuring system behavior met expected timing and amplitude performance.</li>
-                <li>Improved diagnostic capabilities in the MUSE stellarator for time-resolved plasma measurements, contributing to studies of transient plasma phenomena (turbulence, blobs, edge-localized modes).</li>
+                <li>Reverse-engineered the Vivado and VHDL design of a mirror Langmuir probe that switches among three discrete biases.</li>
+                <li>Deployed that design on a Red Pitaya.</li>
+                <li>Verified the expected bias relationships on the bench with a second, clock-synchronized Red Pitaya simulating the plasma current.</li>
+                <li>Co-authored the APS Division of Plasma Physics 2025 abstract on high-time-resolution probe diagnostics for MUSE.</li>
             </ul>
         </div>
 
@@ -208,20 +204,20 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <h3>Briggs Pugner</h3>
-                    <p>Computer Engineering Student at UMES</p>
+                    <p>Electrical Engineering, University of Maryland Eastern Shore</p>
                 </div>
                 <div class="footer-section">
                     <h4>Quick Links</h4>
                     <ul>
-                        <li><a href="index.html">Portfolio</a></li>
-                        <li><a href="index.html#education">Education</a></li>
-                        <li><a href="index.html#projects">Projects</a></li>
-                        <li><a href="index.html#contact">Contact</a></li>
+                        <li><a href="../index.html#research">Research</a></li>
+                        <li><a href="../index.html#publications">Publications</a></li>
+                        <li><a href="../index.html#education">Education</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 Briggs Pugner. All rights reserved.</p>
+                <p>&copy; 2026 Briggs Pugner</p>
             </div>
         </div>
     </footer>

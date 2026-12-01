@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sickle Cell Detection Project - Briggs Pugner</title>
+    <title>Microfluidic assay control — Briggs Pugner</title>
     <link rel="stylesheet" href="../styles.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -116,8 +116,8 @@
                 <i class="fas fa-arrow-left"></i>
                 Back to Portfolio
             </a>
-            <h1>Sickle Cell Detection and Tracking Dataset and System</h1>
-            <p>Complete Pipeline for Automated Sickle Cell Identification and Behavior Analysis</p>
+            <h1>Image-based pressure control of a microfluidic assay</h1>
+            <p>Undergraduate Researcher, UMES · Advisor: Yuhao Qiang · Jan 2025–Present</p>
         </div>
     </div>
 
@@ -126,26 +126,28 @@
             <div class="meta-grid">
                 <div class="meta-item">
                     <h4>Duration</h4>
-                    <p>Fall 2025</p>
+                    <p>Jan 2025–Present</p>
                 </div>
                 <div class="meta-item">
                     <h4>Role</h4>
-                    <p>Lead Developer</p>
+                    <p>Undergraduate Researcher</p>
                 </div>
                 <div class="meta-item">
-                    <h4>Institution</h4>
-                    <p>University of Maryland Eastern Shore</p>
+                    <h4>Advisor</h4>
+                    <p>Yuhao Qiang, UMES</p>
                 </div>
                 <div class="meta-item">
                     <h4>Status</h4>
-                    <p>Associated Publication in process</p>
+                    <p>Manuscript in preparation</p>
                 </div>
             </div>
         </div>
 
         <div class="project-section">
-            <h2>Project Overview</h2>
-            <p>This project presents a complete pipeline for automated sickle cell identification and behavior analysis from microscopy images, encompassing dataset curation, annotation, segmentation, feature extraction, detection, and tracking. The system addresses the critical need for automated detection of sickle cell disease, which affects millions worldwide and requires precise morphological analysis for accurate diagnosis.</p>
+            <h2>The loop</h2>
+            <p>The cells are the sample. The subject of the work is a measurement that stays locked on them. I conceived a hydrostatic feedback-control architecture that holds erythrocytes in the microscope field of view: a mathematical model of the fluid system, calibration for unknown plant parameters, and image-based cell-velocity feedback. Microscope video, object detection, Kalman-filter tracking, and pressure actuation hold each cell during deoxygenation–reoxygenation and then advance the next batch.</p>
+            <p>The same rig is an automated microfluidic video assay of sickle-cell blood. A classifier–tracker pipeline ran on seven patients and 23,478 tracked cells. On six patients, population sickling curves match single-cell median times within 1.3 s, and recovery time tracks hemoglobin (r = 0.95). Voxelotor and osivelotor lower the fraction of cells that sickle. In the seventh patient, arms prepared at 60% of the aliquot concentration fall from an untreated sickled-fraction peak of 91% to about 32–34%.</p>
+            <p>Manuscript in preparation with M. Chin, T. Okusolubo, A. Anand, and Y. Qiang. Related review: Pugner et al., “Cell-Based Immuno-Biosensors Using Microfluidics,” <em>Sensors</em> 26, no. 6 (2026): 1970, <a href="https://doi.org/10.3390/s26061970">doi:10.3390/s26061970</a>.</p>
             
             <div class="project-image">
                 <img src="../assets/WebsiteImages/Cell_Full_Image.png" alt="Sickle Cell Detection Results" style="width: 100%; height: 100%; object-fit: cover; border-radius: 10px;">
@@ -153,18 +155,17 @@
         </div>
 
         <div class="project-section">
-            <h2>Research Objectives</h2>
+            <h2>What had to be true</h2>
             <ul>
-                <li>Develop accurate automated detection of sickle cell deformation using computer vision</li>
-                <li>Create a comprehensive dataset with proper annotation for training and validation</li>
-                <li>Implement robust object tracking for temporal analysis of cell behavior</li>
-                <li>Achieve high precision and recall in distinguishing sickle vs normal erythrocytes</li>
-                <li>Build a complete pipeline from raw microscopy images to analysis results</li>
+                <li>A live image had to set the pressure, or the cell left the frame before the oxygen cycle finished.</li>
+                <li>Unknown fluid-plant parameters had to be calibrated, or the model did not match the hardware.</li>
+                <li>Tracks had to survive a full deoxygenation–reoxygenation cycle so a population curve could be compared with single-cell times.</li>
             </ul>
         </div>
 
         <div class="project-section">
-            <h2>Technical Approach</h2>
+            <h2>Classifier and tracker</h2>
+            <p>The pressure loop uses this detector and tracker. The record below is how that classifier was trained.</p>
             <h3>Dataset Preparation and Annotation</h3>
             <p>The dataset comprises 4,462 grayscale microscopy images (3,540 training, 922 validation) annotated according to the YOLO object detection standard, distinguishing "sickle" (class 0) and "normal" (class 1) erythrocytes. Class distribution is balanced (42.4% sickle, 57.6% normal). Image dimensions range from 34×43 to 68×81 pixels.</p>
             
@@ -198,64 +199,16 @@
         </div>
 
         <div class="project-section">
-            <h2>Key Contributions</h2>
-            <ul>
-                <li>Developed complete end-to-end pipeline for sickle cell detection and tracking</li>
-                <li>Created comprehensive dataset of 4,462 annotated microscopy images with balanced class distribution</li>
-                <li>Implemented custom Kalman-Hungarian tracker for robust cell tracking across frames</li>
-                <li>Optimized YOLO12s model training with advanced augmentation strategies</li>
-                <li>Built custom Python tools for dataset annotation and visualization</li>
-                <li>Achieved state-of-the-art performance metrics in sickle cell classification</li>
-            </ul>
-        </div>
-
-
-        <div class="project-section">
-            <h2>Results & Performance</h2>
-            <p>The YOLO12s model achieved exceptional performance metrics:</p>
+            <h2>Detector training record</h2>
+            <p>On the detector’s reported evaluation, YOLO12s reached:</p>
             <ul>
                 <li><strong>mAP@0.5:</strong> 0.9889 (peak 0.9894)</li>
                 <li><strong>Precision:</strong> 95.76%</li>
                 <li><strong>Recall:</strong> 97.05%</li>
-                <li><strong>Training Time:</strong> 51.2 hours over 136 epochs on NVIDIA RTX 4060 GPU</li>
-                <li><strong>Dataset Size:</strong> 4,462 images (3,540 training, 922 validation)</li>
-                <li><strong>Class Balance:</strong> 42.4% sickle cells, 57.6% normal cells</li>
+                <li><strong>Training:</strong> 136 epochs, 51.2 hours, NVIDIA RTX 4060</li>
+                <li><strong>Set:</strong> 4,462 images (3,540 training, 922 validation); 42.4% sickle, 57.6% normal</li>
             </ul>
-            <p>The system demonstrates high accuracy in distinguishing sickle versus normal cells and robust object tracking capabilities. The custom tracking algorithm successfully maintains cell identities across frames with optimized data association parameters.</p>
-        </div>
-
-        <div class="project-section">
-            <h2>Limitations</h2>
-            <p>The current system has several limitations that should be addressed:</p>
-            <ul>
-                <li>Absence of real-time processing capabilities</li>
-                <li>Single-center image sources limiting generalizability</li>
-                <li>Missing acquisition metadata (microscope model, magnification, staining protocol)</li>
-                <li>No DICOM compatibility for clinical integration</li>
-                <li>Limited to grayscale microscopy images</li>
-            </ul>
-        </div>
-
-        <div class="project-section">
-            <h2>Future Work</h2>
-            <p>Future research directions and next steps include:</p>
-            <ul>
-                <li>Integration of multi-source datasets to improve generalizability</li>
-                <li>Implementation of standardized imaging protocols across different institutions</li>
-                <li>Development of DICOM compatibility for clinical deployment</li>
-                <li>Real-time processing optimization for clinical workflow integration</li>
-                <li>Expansion to other blood cell disorders and morphological abnormalities</li>
-                <li>Clinical validation studies with medical professionals</li>
-                <li>Integration with existing medical imaging systems and electronic health records</li>
-            </ul>
-        </div>
-
-        <div class="project-section">
-            <h2>Software and Implementation</h2>
-            <p>Core dependencies include OpenCV, Ultralytics (YOLO), PyTorch & Torchvision, NumPy, Pillow, Matplotlib, Pandas, Cellpose, SciPy, and tkinter. Custom modules include the Kalman-Hungarian tracker, GUI for image/video input, and automated visualization pipeline. The system provides comprehensive analysis outputs including per-cell CSV files with morphological, intensity, and classification metrics.</p>
-            
-            <h3>Hardware Requirements</h3>
-            <p>NVIDIA RTX 4060 GPU or equivalent for optimal training performance. The system is designed to run on standard computing hardware with GPU acceleration for deep learning model training and inference.</p>
+            <p>The assay result that matters is the one above: 23,478 tracked cells, population curves within 1.3 s of single-cell median times, and recovery time correlated with hemoglobin at r = 0.95.</p>
         </div>
     </div>
 
@@ -264,20 +217,20 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <h3>Briggs Pugner</h3>
-                    <p>Computer Engineering Student at UMES</p>
+                    <p>Electrical Engineering, University of Maryland Eastern Shore</p>
                 </div>
                 <div class="footer-section">
                     <h4>Quick Links</h4>
                     <ul>
-                        <li><a href="index.html">Portfolio</a></li>
-                        <li><a href="index.html#education">Education</a></li>
-                        <li><a href="index.html#projects">Projects</a></li>
-                        <li><a href="index.html#contact">Contact</a></li>
+                        <li><a href="../index.html#research">Research</a></li>
+                        <li><a href="../index.html#publications">Publications</a></li>
+                        <li><a href="../index.html#education">Education</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 Briggs Pugner. All rights reserved.</p>
+                <p>&copy; 2026 Briggs Pugner</p>
             </div>
         </div>
     </footer>

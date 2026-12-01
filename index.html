@@ -3,35 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Academic Portfolio - Briggs Pugner</title>
-    <!-- GitHub Pages deployment - Updated -->
+    <title>Briggs Pugner — Electrical Engineering Research</title>
+    <meta name="description" content="Briggs Pugner develops experimental instrumentation, feedback-control systems, and computational methods for precision measurement of physical and biological dynamics.">
     <link rel="stylesheet" href="styles.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
             <div class="nav-logo">
-                <h2>Academic Portfolio</h2>
+                <h2><a href="#home">Briggs Pugner</a></h2>
             </div>
             <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="#home" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#education" class="nav-link">Education</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#projects" class="nav-link">Projects</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#skills" class="nav-link">Skills</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contact" class="nav-link">Contact</a>
-                </li>
+                <li class="nav-item"><a href="#research" class="nav-link">Research</a></li>
+                <li class="nav-item"><a href="#publications" class="nav-link">Publications</a></li>
+                <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
             <div class="hamburger">
                 <span class="bar"></span>
@@ -41,281 +29,134 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="hero-container">
             <div class="hero-content">
                 <h1 class="hero-title">Briggs Pugner</h1>
-                <p class="hero-subtitle">Computer Engineering Student & Research Portfolio</p>
+                <p class="hero-subtitle">Electrical engineering research</p>
                 <p class="hero-description">
-                    Welcome to my academic portfolio showcasing my educational journey, 
-                    research contributions, and achievements in Computer Engineering at the University of Maryland Eastern Shore.
+                    Experimental instrumentation, feedback-control systems, and computational methods for precision measurement and the study of physical and biological dynamics. The work measures a physical system, builds a model that matches the hardware, and closes the loop.
                 </p>
+                <p class="hero-status">B.S. Electrical Engineering, University of Maryland Eastern Shore · Expected May 2027 · GPA 4.00 · Richard A. Henson Honors Program</p>
                 <div class="hero-buttons">
-                    <a href="#education" class="btn btn-primary">Explore Portfolio</a>
-                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    <a href="#research" class="btn btn-primary">Research</a>
+                    <a href="assets/Briggs_Pugner_CV.pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">CV</a>
+                    <a href="https://scholar.google.com/citations?user=hnBTxCgAAAAJ" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Google Scholar</a>
                 </div>
             </div>
             <div class="hero-image">
-                <div class="research-poster" style="display: flex; flex-direction: column; align-items: center; max-width: 900px; margin: 0 auto; position: relative;">
-                    <!-- Top image (SULI Poster) -->
-                    <div style="margin-bottom: 1.5rem;">
-                        <img src="assets/WebsiteImages/SULI_Poster.png" alt="SULI Research Poster" style="width: auto; max-width: 350px; height: auto; border-radius: 15px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);">
-                    </div>
-                    <!-- Bottom row with two images -->
-                    <div style="display: flex; gap: 3rem; justify-content: center; align-items: flex-start;">
-                        <img src="assets/WebsiteImages/UMES_Symposium.jpg" alt="UMES Symposium" style="width: auto; max-width: 280px; height: auto; border-radius: 15px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);">
-                        <img src="assets/WebsiteImages/NASA_Award.jpg" alt="NASA Award" style="width: auto; max-width: 280px; height: auto; border-radius: 15px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);">
+                <div class="research-poster">
+                    <img src="assets/WebsiteImages/SULI_Poster.png" alt="SULI poster on high-speed plasma diagnostics for the MUSE stellarator">
+                    <div class="poster-row">
+                        <img src="assets/WebsiteImages/UMES_Symposium.jpg" alt="Presentation at the UMES undergraduate research symposium">
+                        <img src="assets/WebsiteImages/NASA_Award.jpg" alt="NASA Outstanding Achievement Award">
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Education & Awards Section -->
-    <section id="education" class="section">
+    <section id="research" class="section bg-light">
         <div class="container">
-            <h2 class="section-title">Education & Awards</h2>
-            
-            <!-- Education & Awards Side by Side -->
-            <div class="education-awards-container">
-                <!-- Education Section -->
-                <div class="education-section">
-                    <h3 class="subsection-title">
-                        <i class="fas fa-graduation-cap"></i>
-                        Academic Background
-                    </h3>
-                    <div class="education-timeline">
-                        <div class="timeline-item">
-                            <div class="timeline-marker"></div>
-                            <div class="timeline-content">
-                                <h3>Bachelor of Science in Computer Engineering</h3>
-                                <h4>University of Maryland Eastern Shore</h4>
-                                <p class="timeline-date">2022 - 2025 (Expected)</p>
-                                <p class="timeline-description">
-                                    Junior Computer Engineering student with focus on hardware design, embedded systems, 
-                                    and computer vision applications. Currently maintaining perfect academic standing.
-                                </p>
-                                <div class="achievements">
-                                    <span class="achievement-tag">GPA: 4.0/4.0</span>
-                                    <span class="achievement-tag">Dean's List (2024-2025)</span>
-                                    <span class="achievement-tag">Richard A. Henson Honors Program (2024-2025)</span>
-                                    <span class="achievement-tag">NASA Outstanding Achievement Award (2025)</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Awards Section -->
-                <div class="awards-section">
-                    <h3 class="subsection-title">
-                        <i class="fas fa-trophy"></i>
-                        Recognition & Honors
-                    </h3>
-                    <div class="awards-grid">
-                        <div class="award-card">
-                            <div class="award-icon">
-                                <i class="fas fa-rocket"></i>
-                            </div>
-                            <div class="award-content">
-                                <h3>Outstanding Achievement Award</h3>
-                                <p class="award-organization">NASA</p>
-                                <p class="award-date">2025</p>
-                                <p class="award-description">
-                                    Received NASA Outstanding Achievement Award in recognition for developing an Automated Launcher Control System for a sounding rocket launcher, integrating advanced data communication protocols, fiber-optic control interfaces, and safety blockout angle calculations in polar coordinates to ensure secure and fault-tolerant launch operations.
-                                </p>
-                            </div>
-                        </div>
-                        
-                        <div class="award-card">
-                            <div class="award-icon">
-                                <i class="fas fa-graduation-cap"></i>
-                            </div>
-                            <div class="award-content">
-                                <h3>Dean's List</h3>
-                                <p class="award-organization">University of Maryland Eastern Shore</p>
-                                <p class="award-date">2024-2025</p>
-                                <p class="award-description">
-                                    Consistent academic excellence maintaining a perfect 4.0 GPA throughout undergraduate studies.
-                                </p>
-                            </div>
-                        </div>
-                        
-                        <div class="award-card">
-                            <div class="award-icon">
-                                <i class="fas fa-medal"></i>
-                            </div>
-                            <div class="award-content">
-                                <h3>Richard A. Henson Honors Program</h3>
-                                <p class="award-organization">University of Maryland Eastern Shore</p>
-                                <p class="award-date">2024-2025</p>
-                                <p class="award-description">
-                                    Selected for the prestigious honors program recognizing academic excellence and leadership potential.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-
-    <!-- Projects Section -->
-    <section id="projects" class="section bg-light">
-        <div class="container">
-            <h2 class="section-title">Research Projects</h2>
+            <h2 class="section-title">Research</h2>
+            <p class="research-lede">Three closed loops, then the instruments that produce the reading: a launcher at Wallops, a rigid body in microgravity, and a microfluidic assay whose cells are the sample.</p>
             <div class="projects-grid">
                 <div class="project-card">
                     <div class="project-image">
-                        <img src="assets/WebsiteImages/MUSE.jpeg" alt="Mirror Langmuir Probe Project" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
+                        <img src="assets/WebsiteImages/Launcher.jpg" alt="Sounding-rocket launcher at NASA Wallops" loading="lazy">
                     </div>
                     <div class="project-content">
-                        <h3>Mirror Langmuir Probe for MUSE Compact Stellarator</h3>
-                        <p class="project-role">Research Intern</p>
-                        <p class="project-duration">Summer 2025</p>
-                        <p class="project-description">
-                            Developing advanced plasma diagnostic tools for the MUSE compact stellarator 
-                            fusion research project.
-                        </p>
+                        <h3>Sounding-rocket launcher pointing</h3>
+                        <p class="project-role">Engineering Intern · NASA Wallops Flight Facility</p>
+                        <p class="project-duration">Summers 2023 and 2024, Spring 2025</p>
+                        <p class="project-description">Designed the embedded control architecture for azimuth and elevation of a sounding-rocket launcher rated for loads up to about 50,000 lb. A position reading drives the pointing loop, through microcontroller interfaces, custom KiCad boards, and the operational control software.</p>
                         <div class="project-tech">
-                            <span class="tech-tag">Plasma Physics</span>
-                            <span class="tech-tag">Fusion Technology</span>
-                            <span class="tech-tag">Instrumentation</span>
+                            <span class="tech-tag">Feedback control</span>
+                            <span class="tech-tag">Embedded systems</span>
+                            <span class="tech-tag">KiCad</span>
                         </div>
                         <div class="project-links">
-                            <a href="projects/muse-stellarator-project.html" class="project-link">
-                                <i class="fas fa-external-link-alt"></i> View Details
-                            </a>
+                            <a href="projects/automated-launcher-control-system.html" class="project-link">View details</a>
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="project-card">
                     <div class="project-image">
-                        <img src="assets/WebsiteImages/Launcher.jpg" alt="Automated Launcher Control System" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
+                        <img src="assets/WebsiteImages/3-axis-cover.png" alt="Tunable-inertia rigid body" loading="lazy">
                     </div>
                     <div class="project-content">
-                        <h3>Automated Launcher Control System</h3>
-                        <p class="project-role">Lead Developer</p>
-                        <p class="project-duration">Spring 2025</p>
-                        <p class="project-description">
-                            Advanced automated control system for NASA launch vehicle operations, 
-                            featuring real-time monitoring and safety protocols.
-                        </p>
+                        <h3>Tunable inertia in microgravity</h3>
+                        <p class="project-role">Undergraduate Researcher · UMES</p>
+                        <p class="project-duration">Oct 2025–Present · Advisors: Aaron H. Persad and Kausik S. Das</p>
+                        <p class="project-description">Built a digital twin of a tunable-inertia rigid body flown on a Falcon 20. Intermediate-axis instability was predicted for arm angles between about 9.5° and 54.5°. The flown angle, near 42.9°, lies in that window, and flipping occurred with the spin axis as the intermediate principal axis. Measured principal moments agree with the CAD prediction.</p>
                         <div class="project-tech">
-                            <span class="tech-tag">Embedded Systems</span>
-                            <span class="tech-tag">Serial Communication</span>
-                            <span class="tech-tag">Data Decoding</span>
+                            <span class="tech-tag">Rigid-body dynamics</span>
+                            <span class="tech-tag">Digital twin</span>
+                            <span class="tech-tag">Manuscript in preparation</span>
                         </div>
                         <div class="project-links">
-                            <a href="projects/automated-launcher-control-system.html" class="project-link">
-                                <i class="fas fa-external-link-alt"></i> View Details
-                            </a>
+                            <a href="projects/moments-of-inertia-project.html" class="project-link">View details</a>
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="project-card">
                     <div class="project-image">
-                        <img src="assets/WebsiteImages/SickleDetectionCover.png" alt="Sickle Cell Detection Project" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
+                        <img src="assets/WebsiteImages/SickleDetectionCover.png" alt="Microfluidic cell imaging assay" loading="lazy">
                     </div>
                     <div class="project-content">
-                        <h3>Training of Neural Network based on the Deformation of Sickle Cells using computer vision</h3>
-                        <p class="project-role">Lead Developer</p>
-                        <p class="project-duration">Fall 2025</p>
-                        <p class="project-description">
-                            Developing computer vision algorithms for automated detection and analysis 
-                            of sickle cell disease in medical imaging.
-                        </p>
+                        <h3>Image-based pressure control of a microfluidic assay</h3>
+                        <p class="project-role">Undergraduate Researcher · UMES</p>
+                        <p class="project-duration">Jan 2025–Present · Advisor: Yuhao Qiang</p>
+                        <p class="project-description">Closed a hydrostatic pressure loop on microscope video so cells stay in view across deoxygenation cycles: a fluid-system model, object detection, Kalman tracking, and pressure actuation. On seven patients the assay tracked 23,478 cells. On six, population curves match single-cell median times within 1.3 s, and recovery time tracks hemoglobin (r = 0.95).</p>
                         <div class="project-tech">
-                            <span class="tech-tag">Computer Vision</span>
-                            <span class="tech-tag">Machine Learning</span>
-                            <span class="tech-tag">YOLO</span>
+                            <span class="tech-tag">Feedback control</span>
+                            <span class="tech-tag">Kalman tracking</span>
+                            <span class="tech-tag">Microfluidics</span>
                         </div>
                         <div class="project-links">
-                            <a href="projects/sickle-cell-detection-project.html" class="project-link">
-                                <i class="fas fa-external-link-alt"></i> View Details
-                            </a>
+                            <a href="projects/sickle-cell-detection-project.html" class="project-link">View details</a>
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="project-card">
                     <div class="project-image">
-                        <img src="assets/WebsiteImages/cell_impedance.png" alt="Cell Impedance Project" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
+                        <img src="assets/WebsiteImages/cell_impedance.png" alt="Electrical impedance measurement of cells in a microchannel" loading="lazy">
                     </div>
                     <div class="project-content">
-                        <h3>Cell Impedance Project</h3>
-                        <p class="project-role">Undergraduate Researcher</p>
-                        <p class="project-duration">2025</p>
-                        <p class="project-description">
-                            Investigating electrical impedance characteristics of biological cells for 
-                            medical diagnostics and research applications.
-                        </p>
+                        <h3>FPGA electrical impedance spectroscopy</h3>
+                        <p class="project-role">Undergraduate Researcher · UMES</p>
+                        <p class="project-duration">2025–Present · Advisor: Yuhao Qiang</p>
+                        <p class="project-description">Designed a 100 MHz FPGA quadrature-demodulation architecture, four simultaneous DFT accumulations, and a transimpedance front end on gold-on-glass electrodes under a PDMS channel. At 10 kHz, five reference resistors agreed with a Keysight 34450A to 0.53 Ω rms.</p>
                         <div class="project-tech">
-                            <span class="tech-tag">Electronics</span>
-                            <span class="tech-tag">Biomedical Engineering</span>
-                            <span class="tech-tag">Signal Processing</span>
+                            <span class="tech-tag">FPGA</span>
+                            <span class="tech-tag">Lock-in</span>
+                            <span class="tech-tag">Analog front end</span>
                         </div>
                         <div class="project-links">
-                            <a href="projects/cell-impedance-project.html" class="project-link">
-                                <i class="fas fa-external-link-alt"></i> View Details
-                            </a>
+                            <a href="projects/cell-impedance-project.html" class="project-link">View details</a>
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="project-card">
                     <div class="project-image">
-                        <img src="assets/WebsiteImages/3-axis-cover.png" alt="Moments of Inertia Project" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
+                        <img src="assets/WebsiteImages/MUSE.jpeg" alt="MUSE compact stellarator" loading="lazy">
                     </div>
                     <div class="project-content">
-                        <h3>Moments of Inertia in 3-Axis for Spaceflight Objects</h3>
-                        <p class="project-role">Research Assistant</p>
-                        <p class="project-duration">Fall 2025</p>
-                        <p class="project-description">
-                            Advanced rotational dynamics analysis for aerospace applications, developing comprehensive mathematical 
-                            models and computational tools for spacecraft stability and control systems.
-                        </p>
+                        <h3>Mirror Langmuir probe for MUSE</h3>
+                        <p class="project-role">SULI Intern · Princeton Plasma Physics Laboratory</p>
+                        <p class="project-duration">Jun–Aug 2025 · Mentor: Kenneth C. Hammond</p>
+                        <p class="project-description">Reverse-engineered the Vivado and VHDL implementation of a mirror Langmuir probe for three discrete biases and deployed it on a Red Pitaya. Bench-checked the bias relationships with a second, clock-synchronized Red Pitaya standing in for the plasma current. Co-authored the APS Division of Plasma Physics 2025 abstract.</p>
                         <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">CAD</span>
-                            <span class="tech-tag">3D Printing</span>
-                            <span class="tech-tag">Rotational Dynamics</span>
-                            <span class="tech-tag">Aerospace Engineering</span>
+                            <span class="tech-tag">FPGA</span>
+                            <span class="tech-tag">VHDL</span>
+                            <span class="tech-tag">Plasma diagnostics</span>
                         </div>
                         <div class="project-links">
-                            <a href="projects/moments-of-inertia-project.html" class="project-link">
-                                <i class="fas fa-external-link-alt"></i> View Details
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/WebsiteImages/RadiativeCooling.jpg" alt="Radiative Cooling Project" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3>Radiative Cooling Project</h3>
-                        <p class="project-role">Undergraduate Researcher</p>
-                        <p class="project-duration">2024 - 2025</p>
-                        <p class="project-description">
-                            Developing innovative radiative cooling technologies for energy-efficient applications. 
-                            Working on materials science and thermal management systems.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Thermal Engineering</span>
-                            <span class="tech-tag">Materials Science</span>
-                            <span class="tech-tag">Energy Systems</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="projects/radiative-cooling-project.html" class="project-link">
-                                <i class="fas fa-external-link-alt"></i> View Details
-                            </a>
+                            <a href="projects/muse-stellarator-project.html" class="project-link">View details</a>
                         </div>
                     </div>
                 </div>
@@ -323,239 +164,142 @@
         </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section">
+    <section id="publications" class="section">
         <div class="container">
-            <h2 class="section-title">Skills & Expertise</h2>
-            <div class="skills-container">
-                <div class="skills-category">
-                    <div class="category-header">
-                        <i class="fas fa-code"></i>
-                        <h3>Programming Languages</h3>
-                    </div>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">Python</span>
-                            </div>
-                            <div class="skill-progress-container">
-                                <div class="skill-progress"  data-width="80%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">Verilog</span>
-                            </div>
-                            <div class="skill-progress-container">
-                                <div class="skill-progress"  data-width="85%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">VHDL</span>
-                            </div>
-                            <div class="skill-progress-container">
-                                <div class="skill-progress"  data-width="80%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">C++</span>
-                            </div>
-                            <div class="skill-progress-container">
-                                <div class="skill-progress"  data-width="70%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="skills-category">
-                    <div class="category-header">
-                        <i class="fas fa-tools"></i>
-                        <h3>Engineering Software</h3>
-                    </div>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">Fusion 360</span>
-                            </div>
-                            <div class="skill-progress-container">
-                                <div class="skill-progress"  data-width="90%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">KiCad</span>
-                            </div>
-                            <div class="skill-progress-container">
-                                <div class="skill-progress"  data-width="80%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">SolidWorks</span>
-                            </div>
-                            <div class="skill-progress-container">
-                                <div class="skill-progress"  data-width="75%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">LTspice</span>
-                            </div>
-                            <div class="skill-progress-container">
-                                <div class="skill-progress"  data-width="65%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">Linux</span>
-                            </div>
-                            <div class="skill-progress-container">
-                                <div class="skill-progress"  data-width="60%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">NI LabVIEW</span>
-                            </div>
-                            <div class="skill-progress-container">
-                                <div class="skill-progress"  data-width="40%"></div>
-                            </div>
+            <h2 class="section-title">Publications and presentations</h2>
+            <div class="pub-list">
+                <article class="pub-item">
+                    <p class="pub-kicker">Peer-reviewed</p>
+                    <p>Pugner, B., Petersson, E., Ahmed, S., Mustafa, M., Okoh, J., and Qiang, Y. “Cell-Based Immuno-Biosensors Using Microfluidics.” <em>Sensors</em> 26, no. 6 (2026): 1970. <a href="https://doi.org/10.3390/s26061970" target="_blank" rel="noopener noreferrer">https://doi.org/10.3390/s26061970</a></p>
+                </article>
+                <article class="pub-item">
+                    <p class="pub-kicker">Manuscripts in preparation</p>
+                    <p>Pugner, B., Derickson, J., Weaver, W. L., Persad, A. H., and Das, K. S. “Tunable inertia controls rigid-body flipping in microgravity.”</p>
+                    <p>Pugner, B., Chin, M., Okusolubo, T., Anand, A., and Qiang, Y. “A Next-Generation AI-Enabled Batch-processing Microfluidic Platform for High-Throughput Single-Cell Quantification of Sickling Dynamics and Anti-Sickling Drug Response.”</p>
+                </article>
+                <article class="pub-item">
+                    <p class="pub-kicker">Conference presentations</p>
+                    <p>Pugner, B., Chu, X., Hammond, K. C., Kiviat, J. A., Zarnstorff, M. C., and Hyppolite, L. “High-Time-Resolution Mirror Langmuir Probe Diagnostics for Transient Plasma Measurements in the MUSE Stellarator.” 67th Annual Meeting of the APS Division of Plasma Physics (2025), abstract and poster.</p>
+                    <p>Pugner, B. “Experimental Investigation of the Dzhanibekov Effect in Microgravity.” Harvard Soft Math Symposium, May 2026, poster.</p>
+                    <p>Pugner, B. “Blood Cell Classification.” National Collegiate Honors Council Annual Conference, 2025, presentation.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>B.S., Electrical Engineering</h3>
+                        <h4>University of Maryland Eastern Shore, Princess Anne, Maryland</h4>
+                        <p class="timeline-date">August 2024 – May 2027 (expected) · Completed in three years</p>
+                        <p class="timeline-description">GPA 4.00/4.00. Additional collegiate coursework at Salisbury University and Wor-Wic Community College. President, UMES Space Research Club, 2025–present.</p>
+                        <div class="achievements">
+                            <span class="achievement-tag">Richard A. Henson Honors Program</span>
+                            <span class="achievement-tag">STEM STARS</span>
+                            <span class="achievement-tag">NASA Outstanding Achievement Award (2025)</span>
+                            <span class="achievement-tag">First Place, Oral Presentation, UMES Spring Symposium (2026)</span>
+                            <span class="achievement-tag">NCHC SPUR Award, Third Place (2025)</span>
+                            <span class="achievement-tag">Goldwater Scholarship Campus Nominee (2026)</span>
+                            <span class="achievement-tag">DOE SULI, PPPL (2025)</span>
+                            <span class="achievement-tag">Argonne/NERSC HPC Bootcamp (Aug 2026)</span>
                         </div>
                     </div>
                 </div>
-                
-                <div class="skills-category">
-                    <div class="category-header">
-                        <i class="fas fa-language"></i>
-                        <h3>Languages</h3>
+            </div>
+
+            <h3 class="methods-heading">Methods</h3>
+            <div class="method-groups">
+                <div class="method-group">
+                    <h3>Instrumentation and control</h3>
+                    <div class="project-tech">
+                        <span class="tech-tag">Feedback control</span>
+                        <span class="tech-tag">System identification</span>
+                        <span class="tech-tag">Impedance spectroscopy</span>
+                        <span class="tech-tag">Analog electronics</span>
+                        <span class="tech-tag">Microfluidic pressure control</span>
                     </div>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <div class="skill-info">
-                                <span class="skill-name">English</span>
-                            </div>
-                            <div class="skill-progress-container">
-                                <div class="skill-progress"  data-width="100%"></div>
-                            </div>
-                        </div>
+                </div>
+                <div class="method-group">
+                    <h3>FPGA and embedded</h3>
+                    <div class="project-tech">
+                        <span class="tech-tag">Xilinx Zynq</span>
+                        <span class="tech-tag">Vivado</span>
+                        <span class="tech-tag">Red Pitaya</span>
+                        <span class="tech-tag">Eclypse Z7</span>
+                        <span class="tech-tag">Digital lock-in</span>
+                        <span class="tech-tag">KiCad</span>
+                    </div>
+                </div>
+                <div class="method-group">
+                    <h3>Computation</h3>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">MATLAB / Simulink</span>
+                        <span class="tech-tag">C / C++</span>
+                        <span class="tech-tag">Kalman filtering</span>
+                        <span class="tech-tag">Rigid-body dynamics</span>
+                        <span class="tech-tag">PyTorch</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section bg-light">
+    <section id="contact" class="section">
         <div class="container">
             <h2 class="section-title">Contact</h2>
-            <div class="contact-container">
-                <div class="contact-info">
-                    <h3>Get In Touch</h3>
-                    <p>I'm always interested in discussing research opportunities, collaborations, and academic discussions.</p>
-                    
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h4>Email</h4>
-                            <p>Bjpugner@umes.edu</p>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <h4>Location</h4>
-                            <p>University of Maryland Eastern Shore, Maryland, United States</p>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <div>
-                            <h4>Phone</h4>
-                            <p>443-373-9424</p>
-                        </div>
-                    </div>
-                    
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/briggs-pugner/" class="social-link">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                        <a href="https://briggspugner.weebly.com/" class="social-link">
-                            <i class="fas fa-globe"></i>
-                        </a>
+            <div class="contact-panel">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p><a href="mailto:bjpugner@umes.edu">bjpugner@umes.edu</a></p>
                     </div>
                 </div>
-                
-                <div class="contact-form">
-                    <form>
-                        <div class="form-group">
-                            <input type="text" placeholder="Your Name" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" placeholder="Your Email" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="text" placeholder="Subject" required>
-                        </div>
-                        <div class="form-group">
-                            <textarea placeholder="Your Message" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                    </form>
+                <div class="contact-item">
+                    <i class="fas fa-university"></i>
+                    <div>
+                        <h4>Institution</h4>
+                        <p>University of Maryland Eastern Shore, Princess Anne, Maryland</p>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://scholar.google.com/citations?user=hnBTxCgAAAAJ" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+                    <a href="https://www.linkedin.com/in/briggs-pugner/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="assets/Briggs_Pugner_CV.pdf" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="CV PDF"><i class="fas fa-file-pdf"></i></a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
                 <div class="footer-section">
-                    <h3>Academic Portfolio</h3>
-                    <p>Showcasing academic achievements and research contributions.</p>
+                    <h3>Briggs Pugner</h3>
+                    <p>Electrical Engineering, University of Maryland Eastern Shore.</p>
                 </div>
                 <div class="footer-section">
-                    <h4>Quick Links</h4>
+                    <h4>On this page</h4>
                     <ul>
-                        <li><a href="#education">Education & Awards</a></li>
-                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#research">Research</a></li>
+                        <li><a href="#publications">Publications</a></li>
+                        <li><a href="#education">Education</a></li>
+                        <li><a href="assets/Briggs_Pugner_CV.pdf">CV (PDF)</a></li>
                     </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Connect</h4>
-                    <div class="footer-social">
-                        <a href="https://www.linkedin.com/in/briggs-pugner/"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://briggspugner.weebly.com/"><i class="fas fa-globe"></i></a>
-                    </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 Briggs Pugner. All rights reserved.</p>
+                <p>&copy; 2026 Briggs Pugner</p>
             </div>
         </div>
     </footer>
 
     <script src="scripts/script.js"></script>
-    <script>
-        // Debug skill bars
-        document.addEventListener('DOMContentLoaded', function() {
-            console.log('DOM loaded, checking skill bars...');
-            const skillBars = document.querySelectorAll('.skill-progress');
-            console.log('Found skill bars:', skillBars.length);
-            
-            // Test animation after 2 seconds
-            setTimeout(() => {
-                skillBars.forEach((bar, index) => {
-                    const width = bar.getAttribute('data-width');
-                    console.log(`Animating bar ${index}: ${width}`);
-                    bar.style.width = width;
-                });
-            }, 2000);
-        });
-    </script>
 </body>
 </html>

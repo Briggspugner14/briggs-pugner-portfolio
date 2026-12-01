@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Moments of Inertia in 3-Axis for Spaceflight Objects - Briggs Pugner</title>
+    <title>Tunable inertia in microgravity — Briggs Pugner</title>
     <link rel="stylesheet" href="../styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
@@ -154,17 +154,17 @@
                 <i class="fas fa-arrow-left"></i>
                 Back to Portfolio
             </a>
-            <h1>Moments of Inertia in 3-Axis for Spaceflight Objects</h1>
-            <p class="subtitle">Experimental Analysis Using Angular Acceleration Measurements</p>
+            <h1>Tunable inertia in microgravity</h1>
+            <p class="subtitle">Undergraduate Researcher, UMES · Advisors: Aaron H. Persad and Kausik S. Das · Oct 2025–Present</p>
             
             <div class="project-meta">
                 <div class="meta-item">
                     <i class="fas fa-calendar"></i>
-                    <strong>Duration:</strong> 2025
+                    <strong>Duration:</strong> Oct 2025–Present
                 </div>
                 <div class="meta-item">
                     <i class="fas fa-user"></i>
-                    <strong>Role:</strong> Research Assistant
+                    <strong>Advisors:</strong> Aaron H. Persad and Kausik S. Das
                 </div>
                 <div class="meta-item">
                     <i class="fas fa-university"></i>
@@ -176,10 +176,9 @@
 
     <div class="project-container">
         <div class="project-section">
-            <h2>Project Overview</h2>
-            <p>This project focuses on experimentally determining the moments of inertia for spaceflight objects by spinning them around their three different axes. The experimental setup uses a falling mass system to generate known torque, which is applied to rotate the test object. Angular acceleration is measured using specialized instrumentation connected to a PASCO data acquisition system.</p>
-            
-            <p>The spaceflight object is first modeled in CAD software (Fusion 360), then 3D printed and assembled. Custom mounts are designed and printed to connect the object to the angular acceleration measurement system, ensuring precise alignment and minimal interference with the rotational motion.</p>
+            <h2>The model had to use the angle that flew</h2>
+            <p>This is a digital twin of a tunable-inertia rigid body flown in parabolic flight. Principal moments come from CAD geometry, component masses, and experimental center-of-mass and inertial measurements. The center of mass was measured from reaction forces on a simply supported beam and combined with the CAD masses. The measured moments agree with the CAD prediction across the arm-angle configurations.</p>
+            <p>Intermediate-axis instability was predicted for arm angles between about 9.5° and 54.5°. On a Falcon 20, the flown configuration near 42.9° lies inside that window. Flipping occurred when the spin axis was the intermediate principal axis, consistent with torque-free Euler dynamics. The simulation matches the motion when the model uses the arm angle that actually flew.</p>
             
             <div class="project-image">
                 <img src="../assets/WebsiteImages/3-axis-cover.png" alt="3-Axis Moment of Inertia Project" style="width: 100%; max-width: 600px; height: auto; object-fit: cover; border-radius: 10px;">
@@ -187,96 +186,30 @@
         </div>
 
         <div class="project-section">
-            <h2>Research Objectives</h2>
+            <h2>What was checked</h2>
             <ul class="objectives-list">
-                <li>Design and fabricate a spaceflight object using CAD modeling and 3D printing</li>
-                <li>Create custom mounting systems to interface with angular acceleration measurement equipment</li>
-                <li>Develop experimental procedures for measuring moments of inertia around three orthogonal axes</li>
-                <li>Implement a falling mass torque generation system for known torque application</li>
-                <li>Integrate PASCO instrumentation for precise angular acceleration data collection</li>
-                <li>Analyze experimental data to determine accurate moment of inertia values</li>
-                <li>Compare experimental results with theoretical calculations from CAD models</li>
+                <li>Predicted intermediate-axis window: arm angles from about 9.5° to 54.5°.</li>
+                <li>Flown configuration on a Falcon 20: near 42.9°, inside that window.</li>
+                <li>Flipping occurred when the spin axis was the intermediate principal axis.</li>
+                <li>Measured principal moments agree with the CAD prediction across arm angles.</li>
             </ul>
         </div>
 
         <div class="project-section">
-            <h2>Methodology</h2>
-            <p>The experimental methodology follows a systematic approach to determine moments of inertia using the fundamental relationship τ = Iα, where τ is torque, I is moment of inertia, and α is angular acceleration.</p>
-            
-            <h3>Phase 1: Design and Fabrication</h3>
-            <ul class="approach-list">
-                <li>Model the spaceflight object in Fusion 360 with precise geometric specifications</li>
-                <li>Design custom mounting brackets and interfaces for angular acceleration sensors</li>
-                <li>3D print all components using appropriate materials for structural integrity</li>
-                <li>Assemble the complete test object with integrated mounting systems</li>
-            </ul>
-            
-            <h3>Phase 2: Experimental Setup</h3>
-            <ul class="approach-list">
-                <li>Implement a falling mass system to generate known torque (τ = mgr, where m is mass, g is gravity, r is radius)</li>
-                <li>Connect the test object to angular acceleration measurement instrumentation</li>
-                <li>Interface measurement equipment with PASCO data acquisition system for real-time data collection</li>
-                <li>Ensure proper alignment of rotational axes to minimize measurement errors</li>
-            </ul>
-            
-            <h3>Phase 3: Data Collection and Analysis</h3>
-            <ul class="approach-list">
-                <li>Apply known torque and measure resulting angular acceleration for each axis</li>
-                <li>Use the relationship τ = Iα to calculate moments of inertia for each rotational axis</li>
-                <li>Collect multiple data points for statistical analysis and error reduction</li>
-                <li>Use Python for data processing, analysis, and visualization of results</li>
-            </ul>
+            <h2>Beyond the rigid body</h2>
+            <p>The same accounting was extended to an articulated human diver, with time-varying inertia and internal angular momentum, to ask whether an apparent rotational reversal can be told apart from rigid-body intermediate-axis instability. A follow-on flight experiment uses servo-driven movable masses and a spin-up platform.</p>
+            <p>Manuscript in preparation with J. Derickson, W. L. Weaver, A. H. Persad, and K. S. Das: “Tunable inertia controls rigid-body flipping in microgravity.” Poster: “Experimental Investigation of the Dzhanibekov Effect in Microgravity,” Harvard Soft Math Symposium, May 2026.</p>
         </div>
 
         <div class="project-section">
-            <h2>Key Contributions</h2>
-            <ul class="contributions-list">
-                <li>Designed and modeled the spaceflight object geometry in Fusion 360 CAD software</li>
-                <li>Developed custom mounting systems for angular acceleration sensor integration</li>
-                <li>Fabricated all components using 3D printing technology with appropriate material selection</li>
-                <li>Assembled the complete experimental setup with precise mechanical alignment</li>
-                <li>Implemented the falling mass torque generation system with calibrated mass and radius measurements</li>
-                <li>Integrated PASCO instrumentation for accurate angular acceleration data collection</li>
-                <li>Developed Python-based data analysis algorithms for moment of inertia calculations</li>
-                <li>Performed experimental validation of theoretical moment of inertia calculations</li>
-                <li>Created comprehensive documentation of experimental procedures and results</li>
-            </ul>
-        </div>
-
-        <div class="project-section">
-            <h2>Technical Stack</h2>
+            <h2>Tools</h2>
             <div class="tech-stack">
-                <span class="tech-tag">Fusion 360 (CAD modeling)</span>
-                <span class="tech-tag">3D Printing</span>
-                <span class="tech-tag">PASCO Instrumentation</span>
-                <span class="tech-tag">Angular Acceleration Measurement</span>
-                <span class="tech-tag">Python (Data Analysis)</span>
-                <span class="tech-tag">Experimental Mechanics</span>
-                <span class="tech-tag">Rotational Dynamics</span>
-                <span class="tech-tag">Torque Measurement Systems</span>
+                <span class="tech-tag">CAD mass properties</span>
+                <span class="tech-tag">Center-of-mass measurement</span>
+                <span class="tech-tag">Rigid-body dynamics</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">MATLAB</span>
             </div>
-        </div>
-
-        <div class="project-section">
-            <h2>Results & Impact</h2>
-            <p>This experimental approach successfully demonstrates the practical application of rotational dynamics principles in aerospace engineering. The project provides valuable insights into:</p>
-            <ul>
-                <li><strong>Experimental Validation:</strong> Comparing theoretical moment of inertia calculations with actual measurements</li>
-                <li><strong>CAD Integration:</strong> Bridging the gap between digital design and physical testing</li>
-                <li><strong>Instrumentation:</strong> Effective use of PASCO equipment for precise angular acceleration measurements</li>
-                <li><strong>3D Printing Applications:</strong> Rapid prototyping for aerospace component testing</li>
-                <li><strong>Educational Value:</strong> Hands-on learning of rotational dynamics and experimental methods</li>
-                <li><strong>Future Applications:</strong> Foundation for more complex spacecraft dynamics studies</li>
-            </ul>
-        </div>
-
-        <div class="project-section">
-            <h2>Future Work</h2>
-            <p>Future research directions include:</p>
-            <ul>
-                <li>Refinement of mounting system designs for improved measurement accuracy</li>
-                <li>Publication of experimental methodology and results in engineering journals</li>
-            </ul>
         </div>
     </div>
 

@@ -2,16 +2,17 @@
 const hamburger = document.querySelector('.hamburger');
 const navMenu = document.querySelector('.nav-menu');
 
-hamburger.addEventListener('click', () => {
-    hamburger.classList.toggle('active');
-    navMenu.classList.toggle('active');
-});
+if (hamburger && navMenu) {
+    hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('active');
+        navMenu.classList.toggle('active');
+    });
 
-// Close mobile menu when clicking on a link
-document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
-    hamburger.classList.remove('active');
-    navMenu.classList.remove('active');
-}));
+    document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navMenu.classList.remove('active');
+    }));
+}
 
 // Smooth scrolling for navigation links
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -31,6 +32,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 // Navbar background change on scroll
 window.addEventListener('scroll', () => {
     const navbar = document.querySelector('.navbar');
+    if (!navbar) return;
     if (window.scrollY > 50) {
         navbar.style.background = 'rgba(255, 255, 255, 0.98)';
         navbar.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.15)';
@@ -245,22 +247,6 @@ window.addEventListener('load', () => {
     if (heroTitle) {
         const originalText = heroTitle.textContent;
         typeWriter(heroTitle, originalText, 80);
-    }
-});
-
-// Parallax effect for hero section
-window.addEventListener('scroll', () => {
-    // Disable parallax on small screens for better performance/layout
-    if (window.innerWidth <= 768) {
-        const heroEl = document.querySelector('.hero');
-        if (heroEl) heroEl.style.transform = '';
-        return;
-    }
-    const scrolled = window.pageYOffset;
-    const hero = document.querySelector('.hero');
-    if (hero) {
-        const rate = scrolled * -0.5;
-        hero.style.transform = `translateY(${rate}px)`;
     }
 });
 
@@ -519,19 +505,13 @@ const updateEducation = () => {
 
 // Initialize all functionality when DOM is loaded
 document.addEventListener('DOMContentLoaded', () => {
-    loadWebsiteData();
-    animateSkillBars();
-    fadeInElements();
-    animateCounters();
     lazyLoadImages();
-    addPrintButton();
-    // addThemeToggle(); // Uncomment if you want dark mode toggle
 });
 
 // Handle window resize
 window.addEventListener('resize', () => {
     // Close mobile menu on resize
-    if (window.innerWidth > 768) {
+    if (window.innerWidth > 768 && hamburger && navMenu) {
         hamburger.classList.remove('active');
         navMenu.classList.remove('active');
     }

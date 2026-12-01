@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI-assisted Imaging Flow Cytometry (AIFC) - Briggs Pugner</title>
+    <title>FPGA electrical impedance spectroscopy — Briggs Pugner</title>
     <link rel="stylesheet" href="../styles.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -129,8 +129,8 @@
                 <i class="fas fa-arrow-left"></i>
                 Back to Portfolio
             </a>
-            <h1>AI-assisted Imaging Flow Cytometry (AIFC)</h1>
-            <p>Blood Cell Classification & Electrical Impedance Analysis</p>
+            <h1>FPGA electrical impedance spectroscopy</h1>
+            <p>Undergraduate Researcher, UMES · Advisor: Yuhao Qiang · 2025–Present</p>
         </div>
     </div>
 
@@ -143,22 +143,23 @@
                 </div>
                 <div class="meta-item">
                     <h4>Role</h4>
-                    <p>Computer Vision & Controls Developer</p>
+                    <p>Undergraduate Researcher</p>
                 </div>
                 <div class="meta-item">
-                    <h4>Institution</h4>
-                    <p>University of Maryland Eastern Shore</p>
+                    <h4>Advisor</h4>
+                    <p>Yuhao Qiang, UMES</p>
                 </div>
                 <div class="meta-item">
                     <h4>Status</h4>
-                    <p>My Contribution Completed</p>
+                    <p>Bench-validated on reference parts</p>
                 </div>
             </div>
         </div>
 
         <div class="project-section">
-            <h2>Project Overview</h2>
-            <p>Blood cell heterogeneity and activation play crucial roles in inflammatory responses and immune disorders. Variations in morphology, mechanical properties, and biochemical composition serve as key indicators of these conditions. This research presents an AI-assisted imaging flow cytometry (AIFC) system designed for real-time blood cell classification. Utilizing a pretrained AI model, the system automatically detects and categorizes blood cells from microscopy images while simultaneously measuring cell velocity based on pixel displacement and frame rate. To enhance precision and control, the velocity data feeds into a closed-loop system that dynamically adjusts a custom syringe pump to regulate flow conditions. Additionally, single-cell mechanical properties are extracted by analyzing deformation behavior through constitutive modeling. By integrating AI-driven classification with adaptive fluidic control and electrical impedance measurements, this next-generation AIFC system provides a high-throughput, automated platform for precise single-cell analysis.</p>
+            <h2>The measurement</h2>
+            <p>Individual cells cross a microfluidic channel faster than a slow impedance sweep can follow. I proposed an FPGA measurement and processing architecture for that timing limit, and designed a 100 MHz quadrature-demodulation path that runs four simultaneous DFT accumulations to extract the complex excitation and response voltages. Impedance reconstruction was validated by host-based processing of experimental measurements.</p>
+            <p>The analog front end uses a transimpedance amplifier, with gold-on-glass electrodes under a PDMS microchannel. At 10 kHz, five reference resistors agreed with a Keysight 34450A to 0.53 Ω rms in the real part (largest error 1.0 Ω). Three reference capacitors agreed with an Extech LCR meter to 0.4% rms in reactance. The transimpedance amplifier measured 10,065 V/A, 0.65% above the 10,000 V/A setting, with poles at 1.016 MHz and 15.0 MHz and an input resistance of 55.1 Ω.</p>
             
             <div class="project-image project-image-row" style="display: flex; gap: 2rem; justify-content: center; align-items: center; flex-wrap: nowrap; height: 400px; max-width: 1200px;">
                 <img src="../assets/WebsiteImages/cell_impedance.png" alt="Cell Impedance Project" style="width: 70%; max-width: 600px; height: 100%; object-fit: cover; border-radius: 10px;">
@@ -167,100 +168,30 @@
         </div>
 
         <div class="project-section">
-            <h2>Research Objectives</h2>
+            <h2>Architecture</h2>
+            <p>The digital lock-in runs on an FPGA, including an Eclypse Z7 in this setup. Four DFT accumulations run together at 100 MHz so the complex excitation and response are available from one pass, which is the timing the channel requires. The analog side is a transimpedance stage into gold-on-glass electrodes beneath the PDMS channel.</p>
+            <p>The imaging pressure loop that holds cells in view is a separate experiment, described on the microfluidic assay page. This page is the electrical reading.</p>
+        </div>
+
+        <div class="project-section">
+            <h2>Bench check</h2>
             <ul>
-                <li>Develop an adaptive flow control system for precise cell positioning and velocity management</li>
-                <li>Implement AI-assisted image analysis using pretrained models for automated cell detection and classification</li>
-                <li>Train a YOLOv8-based neural network for high-accuracy RBC and WBC classification</li>
-                <li>Create a closed-loop system integrating flow control with real-time imaging feedback</li>
-                <li>Extract single-cell mechanical properties through deformation behavior analysis</li>
-                <li>Implement electrical impedance measurements using Eclypse Z7 FPGA board with digitizer and AWG modules</li>
-                <li>Correlate electrical impedance properties with cell classification types for enhanced diagnostic accuracy</li>
-                <li>Achieve high-throughput automated classification suitable for clinical diagnostics</li>
-                <li>Enable diagnosis of hemolytic diseases, immune disorders, and blood-related conditions</li>
+                <li>Five reference resistors at 10 kHz: 0.53 Ω rms against a Keysight 34450A in the real part. Largest error 1.0 Ω.</li>
+                <li>Three reference capacitors: 0.4% rms in reactance against an Extech LCR meter.</li>
+                <li>Transimpedance amplifier: 10,065 V/A, 0.65% above the 10,000 V/A setting. Poles at 1.016 MHz and 15.0 MHz. Input resistance 55.1 Ω.</li>
             </ul>
         </div>
 
         <div class="project-section">
-            <h2>Technical Approach</h2>
-            
-            <h3>Adaptive Flow Control</h3>
-            <p>A custom microfluidic chip enables precise control of cell position and velocity using a closed-loop system with real-time feedback from imaging data. The system continuously monitors cell flow and adjusts parameters to maintain optimal conditions for imaging and analysis.</p>
-            
-            <h3>AI-Assisted Image Analysis</h3>
-            <p>Utilizing a pretrained AI model, the system automatically detects and categorizes blood cells from microscopy images. Individual cells are detected and annotated manually with Label Studio software for training data preparation. These annotated cells are segmented and labeled as RBCs or WBCs for training the neural network, ensuring high-quality training data for accurate classification.</p>
-            
-            <h3>Neural Network Classification</h3>
-            <p>The cell images train a YOLOv8-based neural network for automated cell classification. Training data was split into a training set and validation set to assess model performance, with precision for RBC classification reaching 0.943 and WBC classification achieving 0.706.</p>
-            
-            <h3>Closed-loop Velocity Measurement</h3>
-            <p>Cell velocity is assessed by analyzing pixel displacement across frames and frame rate, with the velocity data feeding into a closed-loop system that dynamically adjusts a custom syringe pump to regulate flow conditions. This ensures consistent imaging conditions and optimal analysis results.</p>
-            
-            <h3>Electrical Impedance Measurement System</h3>
-            <p>The system utilizes an Eclypse Z7 FPGA development board equipped with digitizer and arbitrary waveform generator (AWG) modules to perform precise electrical impedance measurements. A custom electrical circuit connects to a microfluidic channel with integrated electrodes at the base, enabling real-time impedance characterization of individual cells as they flow through the measurement zone. The AWG module generates controlled electrical signals across a range of frequencies while the digitizer captures the response, allowing for comprehensive impedance spectroscopy analysis.</p>
-            
-            <h3>Mechanical Properties Analysis</h3>
-            <p>Single-cell mechanical properties are extracted by analyzing deformation behavior through constitutive modeling. This analysis provides insights into cell stiffness, elasticity, and other mechanical characteristics that serve as key indicators of cell health and activation states.</p>
-            
-            <h3>Electrical-Classification Correlation</h3>
-            <p>The electrical impedance measurements are correlated with AI-assisted cell classification to establish relationships between electrical properties and cell types. This dual-parameter approach enhances diagnostic accuracy by combining morphological, mechanical, and electrical characteristics for comprehensive cell analysis.</p>
-        </div>
-
-        <div class="project-section">
-            <h2>Technologies & Tools</h2>
+            <h2>Tools</h2>
             <div class="tech-stack">
-                <span class="tech-tag">Microfluidics</span>
-                <span class="tech-tag">Computer Vision</span>
-                <span class="tech-tag">Machine Learning (YOLOv8)</span>
-                <span class="tech-tag">Neural Networks</span>
-                <span class="tech-tag">Image Processing</span>
-                <span class="tech-tag">Adaptive Flow Control</span>
-                <span class="tech-tag">Real-time Feedback Systems</span>
-                <span class="tech-tag">Label Studio</span>
-                <span class="tech-tag">Constitutive Modeling</span>
-                <span class="tech-tag">Mechanical Properties Analysis</span>
-                <span class="tech-tag">Pretrained AI Models</span>
-                <span class="tech-tag">Pixel Displacement Analysis</span>
-                <span class="tech-tag">FPGA (Eclypse Z7)</span>
-                <span class="tech-tag">Digitizer Module</span>
-                <span class="tech-tag">AWG Module</span>
-                <span class="tech-tag">Electrical Impedance Spectroscopy</span>
-                <span class="tech-tag">Microelectrode Arrays</span>
-                <span class="tech-tag">Electrical Circuit Design</span>
+                <span class="tech-tag">FPGA</span>
+                <span class="tech-tag">Eclypse Z7</span>
+                <span class="tech-tag">Quadrature demodulation</span>
+                <span class="tech-tag">Transimpedance amplifier</span>
+                <span class="tech-tag">PDMS microchannel</span>
+                <span class="tech-tag">Gold-on-glass electrodes</span>
             </div>
-        </div>
-
-        <div class="project-section">
-            <h2>My Key Contributions (Computer Vision & Controls)</h2>
-            <ul>
-                <li>Developed computer vision algorithms for automated cell detection and classification</li>
-                <li>Implemented adaptive flow control system with real-time feedback for optimal cell imaging</li>
-                <li>Utilized pretrained AI models for enhanced cell detection and classification accuracy</li>
-                <li>Trained and optimized YOLOv8 neural network for automated blood cell classification</li>
-                <li>Achieved high precision classification (RBC: 0.943, WBC: 0.706) suitable for clinical applications</li>
-                <li>Created a closed-loop control system enabling autonomous cell analysis in flow conditions</li>
-                <li>Implemented real-time velocity measurement using pixel displacement analysis</li>
-                <li>Developed custom syringe pump control algorithms for precise flow regulation</li>
-                <li>Integrated computer vision feedback with adaptive control systems</li>
-                <li>Built automated cell tracking and classification pipeline for high-throughput analysis</li>
-            </ul>
-        </div>
-
-        <div class="project-section">
-            <h2>Results & Impact</h2>
-            <p>The AI-assisted system accurately classified cells during flow conditions, maintaining high precision for both RBCs and WBCs. The integrated approach significantly increases efficiency and accuracy of cell classification, making it suitable for point-of-care and diagnostic laboratory applications. The system successfully demonstrates the potential for automated blood cell analysis in clinical settings. Additionally, the mechanical properties analysis provides valuable insights into cell deformation behavior, enabling characterization of cell stiffness and elasticity as indicators of cell health and activation states. The electrical impedance measurements using the Eclypse Z7 FPGA board with digitizer and AWG modules successfully captured distinct electrical signatures for different cell types, providing an additional classification parameter that correlates with the AI-based morphological analysis.</p>
-            
-            <p>The system represents a significant advancement in automated cell analysis, providing:</p>
-            <ul>
-                <li>Real-time classification capabilities using pretrained AI models</li>
-                <li>High-throughput processing suitable for clinical workflows</li>
-                <li>Improved accuracy compared to traditional manual methods</li>
-                <li>Mechanical properties analysis for comprehensive cell characterization</li>
-                <li>Electrical impedance measurements for additional cell characterization parameters</li>
-                <li>Multi-parameter analysis combining morphological, mechanical, and electrical properties</li>
-                <li>Potential for point-of-care diagnostic applications</li>
-                <li>Enhanced understanding of blood cell heterogeneity and activation states</li>
-            </ul>
         </div>
     </div>
 
@@ -269,20 +200,20 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <h3>Briggs Pugner</h3>
-                    <p>Computer Engineering Student at UMES</p>
+                    <p>Electrical Engineering, University of Maryland Eastern Shore</p>
                 </div>
                 <div class="footer-section">
                     <h4>Quick Links</h4>
                     <ul>
-                        <li><a href="index.html">Portfolio</a></li>
-                        <li><a href="index.html#education">Education</a></li>
-                        <li><a href="index.html#projects">Projects</a></li>
-                        <li><a href="index.html#contact">Contact</a></li>
+                        <li><a href="../index.html#research">Research</a></li>
+                        <li><a href="../index.html#publications">Publications</a></li>
+                        <li><a href="../index.html#education">Education</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 Briggs Pugner. All rights reserved.</p>
+                <p>&copy; 2026 Briggs Pugner</p>
             </div>
         </div>
     </footer>
