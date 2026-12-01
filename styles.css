@@ -667,6 +667,18 @@ body {
     margin-bottom: 0.5rem;
 }
 
+.status-tag {
+    display: inline-block;
+    background: #fef3c7;
+    color: #92400e;
+    padding: 0.2rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    margin-bottom: 0.55rem;
+}
+
 .project-role {
     color: #2563eb;
     font-weight: 500;

@@ -5,214 +5,53 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tunable inertia in microgravity — Briggs Pugner</title>
     <link rel="stylesheet" href="../styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
-        .project-hero {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 100px 0 60px;
-            text-align: center;
-        }
-        
-        .project-hero h1 {
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-            font-weight: 700;
-        }
-        
-        .project-hero .subtitle {
-            font-size: 1.2rem;
-            opacity: 0.9;
-            margin-bottom: 2rem;
-        }
-        
-        .project-meta {
-            display: flex;
-            justify-content: center;
-            gap: 2rem;
-            flex-wrap: wrap;
-            margin-top: 2rem;
-        }
-        
-        .meta-item {
-            background: rgba(255, 255, 255, 0.1);
-            padding: 0.5rem 1rem;
-            border-radius: 20px;
-            backdrop-filter: blur(10px);
-        }
-        
-        .project-container {
-            max-width: 1000px;
+        .poster-page {
+            max-width: 1200px;
             margin: 0 auto;
-            padding: 0 20px;
+            padding: 96px 20px 48px;
         }
-        
-        .project-section {
-            margin: 3rem 0;
-            padding: 2rem;
-            background: white;
-            border-radius: 15px;
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-        }
-        
-        .project-section h2 {
-            color: #2563eb;
-            margin-bottom: 1.5rem;
-            font-size: 1.8rem;
-            border-bottom: 3px solid #e5e7eb;
-            padding-bottom: 0.5rem;
-        }
-        
-        .project-image {
-            text-align: center;
-            margin: 2rem 0;
-            padding: 2rem;
-            background: #f8fafc;
-            border-radius: 10px;
-        }
-        
-        .tech-stack {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-            margin: 1rem 0;
-        }
-        
-        .tech-tag {
-            background: #dbeafe;
-            color: #1e40af;
-            padding: 0.3rem 0.8rem;
-            border-radius: 15px;
-            font-size: 0.9rem;
-            font-weight: 500;
-        }
-        
-        .back-link {
+        .poster-back {
             display: inline-flex;
             align-items: center;
             gap: 0.5rem;
-            color: #000000;
+            color: #1f2937;
             text-decoration: none;
             font-weight: 500;
-            margin-bottom: 2rem;
-            transition: color 0.3s ease;
+            margin-bottom: 1rem;
         }
-        
-        .back-link:hover {
-            color: #333333;
+        .poster-back:hover {
+            color: #2563eb;
         }
-        
-        .objectives-list, .approach-list, .contributions-list {
-            list-style: none;
-            padding: 0;
+        .poster-page h1 {
+            font-size: 1.75rem;
+            color: #1f2937;
+            margin: 0.75rem 0 1rem;
         }
-        
-        .objectives-list li, .approach-list li, .contributions-list li {
-            background: #f1f5f9;
-            margin: 0.8rem 0;
-            padding: 1rem;
-            border-radius: 8px;
-            border-left: 4px solid #2563eb;
+        .poster-frame {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
         }
-        
-        .objectives-list li::before {
-            content: "•";
-            margin-right: 0.5rem;
-        }
-        
-        .approach-list li::before {
-            content: "•";
-            margin-right: 0.5rem;
-        }
-        
-        .contributions-list li::before {
-            content: "•";
-            margin-right: 0.5rem;
-        }
-        
-        @media (max-width: 768px) {
-            .project-hero h1 {
-                font-size: 2rem;
-            }
-            
-            .project-meta {
-                flex-direction: column;
-                align-items: center;
-            }
-            
-            .project-section {
-                margin: 2rem 0;
-                padding: 1.5rem;
-            }
+        .poster-frame img {
+            display: block;
+            width: 100%;
+            height: auto;
         }
     </style>
 </head>
 <body>
-    <div class="project-hero">
-        <div class="project-container">
-            <a href="../index.html" class="back-link">
-                <i class="fas fa-arrow-left"></i>
-                Back to Portfolio
-            </a>
-            <h1>Tunable inertia in microgravity</h1>
-            <p class="subtitle">Undergraduate Researcher, UMES · Advisors: Aaron H. Persad and Kausik S. Das · Oct 2025–Present</p>
-            
-            <div class="project-meta">
-                <div class="meta-item">
-                    <i class="fas fa-calendar"></i>
-                    <strong>Duration:</strong> Oct 2025–Present
-                </div>
-                <div class="meta-item">
-                    <i class="fas fa-user"></i>
-                    <strong>Advisors:</strong> Aaron H. Persad and Kausik S. Das
-                </div>
-                <div class="meta-item">
-                    <i class="fas fa-university"></i>
-                    <strong>Institution:</strong> University of Maryland Eastern Shore
-                </div>
-            </div>
+    <div class="poster-page">
+        <a href="../index.html#research" class="poster-back">
+            <i class="fas fa-arrow-left"></i>
+            Back to research
+        </a>
+        <h1>Tunable inertia in microgravity</h1>
+        <div class="poster-frame">
+            <img src="../assets/WebsiteImages/harvard-soft-math-poster.jpg" alt="Harvard Soft Math poster: Experimental Investigation of the Dzhanibekov Effect in Microgravity, by Briggs Pugner and coauthors.">
         </div>
     </div>
-
-    <div class="project-container">
-        <div class="project-section">
-            <h2>The model had to use the angle that flew</h2>
-            <p>This is a digital twin of a tunable-inertia rigid body flown in parabolic flight. Principal moments come from CAD geometry, component masses, and experimental center-of-mass and inertial measurements. The center of mass was measured from reaction forces on a simply supported beam and combined with the CAD masses. The measured moments agree with the CAD prediction across the arm-angle configurations.</p>
-            <p>Intermediate-axis instability was predicted for arm angles between about 9.5° and 54.5°. On a Falcon 20, the flown configuration near 42.9° lies inside that window. Flipping occurred when the spin axis was the intermediate principal axis, consistent with torque-free Euler dynamics. The simulation matches the motion when the model uses the arm angle that actually flew.</p>
-            
-            <div class="project-image">
-                <img src="../assets/WebsiteImages/3-axis-cover.png" alt="3-Axis Moment of Inertia Project" style="width: 100%; max-width: 600px; height: auto; object-fit: cover; border-radius: 10px;">
-            </div>
-        </div>
-
-        <div class="project-section">
-            <h2>What was checked</h2>
-            <ul class="objectives-list">
-                <li>Predicted intermediate-axis window: arm angles from about 9.5° to 54.5°.</li>
-                <li>Flown configuration on a Falcon 20: near 42.9°, inside that window.</li>
-                <li>Flipping occurred when the spin axis was the intermediate principal axis.</li>
-                <li>Measured principal moments agree with the CAD prediction across arm angles.</li>
-            </ul>
-        </div>
-
-        <div class="project-section">
-            <h2>Beyond the rigid body</h2>
-            <p>The same accounting was extended to an articulated human diver, with time-varying inertia and internal angular momentum, to ask whether an apparent rotational reversal can be told apart from rigid-body intermediate-axis instability. A follow-on flight experiment uses servo-driven movable masses and a spin-up platform.</p>
-            <p>Manuscript in preparation with J. Derickson, W. L. Weaver, A. H. Persad, and K. S. Das: “Tunable inertia controls rigid-body flipping in microgravity.” Poster: “Experimental Investigation of the Dzhanibekov Effect in Microgravity,” Harvard Soft Math Symposium, May 2026.</p>
-        </div>
-
-        <div class="project-section">
-            <h2>Tools</h2>
-            <div class="tech-stack">
-                <span class="tech-tag">CAD mass properties</span>
-                <span class="tech-tag">Center-of-mass measurement</span>
-                <span class="tech-tag">Rigid-body dynamics</span>
-                <span class="tech-tag">Python</span>
-                <span class="tech-tag">MATLAB</span>
-            </div>
-        </div>
-    </div>
-
-    <script src="../scripts/script.js"></script>
 </body>
 </html>
