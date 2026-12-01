@@ -1,0 +1,259 @@
+:root {
+    --ink: #1c2430;
+    --muted: #4b5563;
+    --blue: #1e3a5f;
+    --accent: #1d4ed8;
+    --line: #e4e0d8;
+    --paper: #f6f4ef;
+    --card: #ffffff;
+    --max: 880px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Source Serif 4", Georgia, serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.7;
+}
+
+a {
+    color: var(--accent);
+}
+
+.nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(246, 244, 239, 0.95);
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(8px);
+}
+
+.nav-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0.85rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.brand {
+    font-family: Inter, sans-serif;
+    font-weight: 600;
+    color: var(--blue);
+    text-decoration: none;
+    letter-spacing: -0.02em;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.25rem;
+    list-style: none;
+    font-family: Inter, sans-serif;
+    font-size: 0.92rem;
+}
+
+.nav-links a {
+    color: var(--ink);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+.wrap {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 0 1.25rem;
+}
+
+.opening {
+    padding: 4.5rem 0 3rem;
+    border-bottom: 1px solid var(--line);
+    background: #fff;
+}
+
+.kicker {
+    font-family: Inter, sans-serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+h1 {
+    font-family: Inter, sans-serif;
+    font-size: 2.6rem;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    color: var(--blue);
+    font-weight: 700;
+}
+
+.opening-lead {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    max-width: 40rem;
+}
+
+.opening-meta {
+    margin-top: 0.75rem;
+    color: var(--muted);
+    font-family: Inter, sans-serif;
+    font-size: 0.95rem;
+}
+
+.opening-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1.5rem;
+}
+
+.opening-actions a {
+    font-family: Inter, sans-serif;
+    text-decoration: none;
+    border: 1px solid var(--blue);
+    color: var(--blue);
+    padding: 0.45rem 0.8rem;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.opening-actions a:hover {
+    background: var(--blue);
+    color: #fff;
+}
+
+section {
+    padding: 3.25rem 0;
+    scroll-margin-top: 4.5rem;
+}
+
+h2 {
+    font-family: Inter, sans-serif;
+    font-size: 1.55rem;
+    letter-spacing: -0.02em;
+    color: var(--blue);
+    margin-bottom: 1rem;
+}
+
+.about p + p {
+    margin-top: 1rem;
+}
+
+.artifact {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 1.5rem 1.5rem 1.25rem;
+    margin-top: 1.5rem;
+}
+
+.artifact h3 {
+    font-family: Inter, sans-serif;
+    font-size: 1.2rem;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.35rem;
+}
+
+.meta {
+    font-family: Inter, sans-serif;
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-bottom: 1rem;
+}
+
+.artifact h4 {
+    font-family: Inter, sans-serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 1rem 0 0.25rem;
+}
+
+.artifact p {
+    margin-bottom: 0.35rem;
+}
+
+.figure {
+    margin: 1rem 0;
+}
+
+.figure img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    display: block;
+}
+
+.doc-link {
+    display: inline-block;
+    margin-top: 0.75rem;
+    font-family: Inter, sans-serif;
+    font-weight: 600;
+}
+
+.viewer {
+    width: 100%;
+    height: 720px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    margin-top: 1rem;
+    background: #fff;
+}
+
+.contact p {
+    margin-bottom: 0.4rem;
+}
+
+footer {
+    border-top: 1px solid var(--line);
+    padding: 1.5rem 0 2rem;
+    color: var(--muted);
+    font-family: Inter, sans-serif;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: var(--blue);
+}
+
+@media (max-width: 720px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    .nav-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 0.75rem 1rem;
+    }
+
+    .viewer {
+        height: 480px;
+    }
+}
