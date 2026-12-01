@@ -1326,11 +1326,15 @@ body {
     display: flex;
     gap: 1rem;
     justify-content: center;
+    align-items: flex-start;
 }
 
 .poster-row img {
     width: auto;
-    max-width: 200px;
+    height: auto;
+    max-width: 210px;
+    align-self: flex-start;
+    object-fit: contain;
     border-radius: 12px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
 }
